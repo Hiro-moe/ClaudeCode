@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English Conversation Practice | Emma AI Tutor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-left">
+        <div class="avatar">🤖</div>
+        <div class="header-info">
+          <h1>Emma — English Tutor</h1>
+          <p>
+            <span class="status-dot"></span>
+            AIチューターと英会話練習
+          </p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="btn-icon" id="clearBtn" title="会話をリセット">
+          🔄 リセット
+        </button>
+      </div>
+    </header>
+
+    <!-- Topic Selector -->
+    <section class="topics-section">
+      <div class="topics-label">トピックを選んで練習開始</div>
+      <div class="topics-scroll">
+        <button class="topic-chip" data-topic="self-intro">
+          <span class="icon">👋</span> 自己紹介
+        </button>
+        <button class="topic-chip" data-topic="travel">
+          <span class="icon">✈️</span> 旅行
+        </button>
+        <button class="topic-chip" data-topic="food">
+          <span class="icon">🍽️</span> 食事・レストラン
+        </button>
+        <button class="topic-chip" data-topic="movies">
+          <span class="icon">🎬</span> 映画・エンタメ
+        </button>
+        <button class="topic-chip" data-topic="work">
+          <span class="icon">💼</span> 仕事・キャリア
+        </button>
+        <button class="topic-chip" data-topic="hobbies">
+          <span class="icon">🎨</span> 趣味
+        </button>
+        <button class="topic-chip" data-topic="daily">
+          <span class="icon">☀️</span> 日常生活
+        </button>
+        <button class="topic-chip" data-topic="shopping">
+          <span class="icon">🛍️</span> ショッピング
+        </button>
+      </div>
+    </section>
+
+    <!-- Chat Messages -->
+    <main class="chat-area" id="chatArea">
+      <div class="welcome" id="welcomeMsg">
+        <div class="welcome-emoji">🗣️</div>
+        <h2>Welcome to English Practice!</h2>
+        <p>Emmaと英語で話しましょう。自然な会話の中で、文法のアドバイスももらえます！</p>
+        <div class="welcome-hint">
+          💡 上のトピックチップを押してスタート<br>
+          または直接英語でメッセージを入力してみよう！
+        </div>
+      </div>
+    </main>
+
+    <!-- Input Area -->
+    <footer class="input-area">
+      <div class="input-wrapper">
+        <textarea
+          id="messageInput"
+          placeholder="Type in English... (Shift+Enter で改行)"
+          rows="1"
+          autocomplete="off"
+          spellcheck="true"
+          lang="en"
+        ></textarea>
+        <button class="btn-send" id="sendBtn" title="送信 (Enter)">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+          </svg>
+        </button>
+      </div>
+      <div class="input-hint">Enter で送信 &nbsp;|&nbsp; Shift+Enter で改行</div>
+    </footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
